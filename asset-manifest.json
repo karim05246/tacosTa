@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/tacosta/static/css/main.5a4e20eb.css",
-    "main.js": "/tacosta/static/js/main.8b3eb354.js",
+    "main.js": "/tacosta/static/js/main.1bbf5216.js",
     "static/js/453.db0d6fcf.chunk.js": "/tacosta/static/js/453.db0d6fcf.chunk.js",
     "static/media/IMG_3702.jpeg": "/tacosta/static/media/IMG_3702.0fe365fb3b76f1aa7e78.jpeg",
     "index.html": "/tacosta/index.html",
     "main.5a4e20eb.css.map": "/tacosta/static/css/main.5a4e20eb.css.map",
-    "main.8b3eb354.js.map": "/tacosta/static/js/main.8b3eb354.js.map",
+    "main.1bbf5216.js.map": "/tacosta/static/js/main.1bbf5216.js.map",
     "453.db0d6fcf.chunk.js.map": "/tacosta/static/js/453.db0d6fcf.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.5a4e20eb.css",
-    "static/js/main.8b3eb354.js"
+    "static/js/main.1bbf5216.js"
   ]
 }
